@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 704" width="100%" role="img" aria-labelledby="mapTitle mapDesc">
+  <title id="mapTitle">Peta Konsep Pembelajaran Bab I: Al-Bayt (Rumah)</title>
+  <desc id="mapDesc">Peta konsep Bahasa Arab Kelas VII Fase D bertema Al-Bayt yang menghubungkan 32 Mufradat, 4 Maharah Berbahasa, Tarakib dan Qawaid, serta Nilai Panca Cinta dan Asesmen.</desc>
+
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1000" height="704" rx="18" ry="18" />
+    </clipPath>
+    <filter id="softShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.08" />
+    </filter>
+    <style>
+      .f-sans { font-family: 'Segoe UI', 'IBM Plex Sans Arabic', Roboto, Arial, sans-serif; }
+      .f-arab { font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', 'Times New Roman', serif; }
+      .hdr-title { font-size: 20px; font-weight: 700; fill: #FFFFFF; }
+      .hdr-sub { font-size: 13px; font-weight: 500; fill: #D1FAE5; }
+      .card-title { font-size: 15px; font-weight: 700; fill: #FFFFFF; }
+      .item-main { font-size: 13.5px; font-weight: 700; fill: #0F172A; }
+      .item-sub { font-size: 12.5px; font-weight: 500; fill: #334155; }
+      .item-arab { font-size: 15.5px; font-weight: 700; fill: #0F5132; }
+      .hub-arab { font-size: 38px; font-weight: 700; fill: #FFFFFF; }
+      .hub-id { font-size: 15px; font-weight: 700; fill: #FEF3C7; letter-spacing: 0.6px; }
+      .hub-sub { font-size: 11.5px; font-weight: 500; fill: #D1FAE5; }
+      .footer-txt { font-size: 11.5px; font-weight: 500; fill: #475569; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    
+    <rect x="0" y="0" width="1000" height="704" fill="#FFFFFF" />
+
+    
+    <rect x="0" y="0" width="1000" height="74" fill="#0F5132" />
+    <text x="500" y="34" text-anchor="middle" class="f-sans hdr-title">PETA KONSEP PEMBELAJARAN — BAB I: اَلْبَيْتُ (RUMAH)</text>
+    <text x="500" y="56" text-anchor="middle" class="f-sans hdr-sub">Bahasa Arab Kelas VII / Fase D (SMP/MTs) • Tahun Ajaran 2026/2027</text>
+
+    
+    <g fill="none" stroke="#0F766E" stroke-width="3" stroke-linecap="round">
+      <path d="M 445 315 C 445 245, 420 203, 380 203" />
+      <path d="M 555 315 C 555 245, 580 203, 620 203" />
+      <path d="M 445 429 C 445 505, 420 559, 380 559" />
+      <path d="M 555 429 C 555 505, 580 559, 620 559" />
+    </g>
+
+    
+    <g fill="#0F5132" stroke="#FFFFFF" stroke-width="2">
+      <circle cx="380" cy="203" r="6" />
+      <circle cx="620" cy="203" r="6" />
+      <circle cx="380" cy="559" r="6" />
+      <circle cx="620" cy="559" r="6" />
+    </g>
+
+    
+    <g filter="url(#softShadow)">
+      <rect x="30" y="98" width="350" height="210" rx="14" fill="#F0FDF4" stroke="#0F5132" stroke-width="1.8" />
+      <path d="M 30 112 Q 30 98 44 98 L 366 98 Q 380 98 380 112 L 380 140 L 30 140 Z" fill="#0F5132" />
+      <text x="205" y="124" text-anchor="middle" class="f-sans card-title">1. اَلْمُفْرَدَاتُ (32 KOSAKATA)</text>
+
+      <circle cx="50" cy="166" r="3.5" fill="#0F5132" />
+      <text x="62" y="170" class="f-sans item-main">10 Rumah &amp; Ruangan</text>
+      <text x="62" y="189" class="f-sans item-sub"><tspan class="f-arab item-arab">اَلْبَيْتُ وَالْغُرَفُ</tspan> (Kamar, Dapur, Taman)</text>
+
+      <circle cx="50" cy="218" r="3.5" fill="#0F5132" />
+      <text x="62" y="222" class="f-sans item-main">6 Bagian-Bagian Rumah</text>
+      <text x="62" y="241" class="f-sans item-sub"><tspan class="f-arab item-arab">أَجْزَاءُ الْبَيْتِ</tspan> (Pintu, Jendela, Atap)</text>
+
+      <circle cx="50" cy="270" r="3.5" fill="#0F5132" />
+      <text x="62" y="274" class="f-sans item-main">16 Benda-Benda di Rumah</text>
+      <text x="62" y="293" class="f-sans item-sub"><tspan class="f-arab item-arab">أَشْيَاءُ الْبَيْتِ</tspan> (Kasur, Lemari, Piring)</text>
+    </g>
+
+    
+    <g filter="url(#softShadow)">
+      <rect x="620" y="98" width="350" height="210" rx="14" fill="#F0FDF4" stroke="#0F766E" stroke-width="1.8" />
+      <path d="M 620 112 Q 620 98 634 98 L 956 98 Q 970 98 970 112 L 970 140 L 620 140 Z" fill="#0F766E" />
+      <text x="795" y="124" text-anchor="middle" class="f-sans card-title">2. EMPAT MAHARAH BERBAHASA</text>
+
+      <circle cx="640" cy="166" r="3.5" fill="#0F766E" />
+      <text x="652" y="170" class="f-sans item-main">Menyimak (<tspan class="f-arab item-arab">اَلِاسْتِمَاعُ</tspan>)</text>
+      <text x="652" y="187" class="f-sans item-sub">Audio dialog Ansyithatu 'Aliyyin</text>
+
+      <circle cx="640" cy="209" r="3.5" fill="#0F766E" />
+      <text x="652" y="213" class="f-sans item-main">Berbicara (<tspan class="f-arab item-arab">اَلْحِوَارُ</tspan>) — Dialog aktivitas rumah</text>
+
+      <circle cx="640" cy="245" r="3.5" fill="#0F766E" />
+      <text x="652" y="249" class="f-sans item-main">Membaca (<tspan class="f-arab item-arab">اَلْقِرَاءَةُ</tspan>) — Teks «بَيْتِي جَنَّتِي»</text>
+
+      <circle cx="640" cy="281" r="3.5" fill="#0F766E" />
+      <text x="652" y="285" class="f-sans item-main">Menulis (<tspan class="f-arab item-arab">اَلْكِتَابَةُ</tspan>) — Deskripsi rumahku</text>
+    </g>
+
+    
+    <g filter="url(#softShadow)">
+      <rect x="30" y="454" width="350" height="210" rx="14" fill="#FFFBEB" stroke="#0F766E" stroke-width="1.8" />
+      <path d="M 30 468 Q 30 454 44 454 L 366 454 Q 380 454 380 468 L 380 496 L 30 496 Z" fill="#0F766E" />
+      <text x="205" y="480" text-anchor="middle" class="f-sans card-title">3. اَلتَّرَاكِيبُ وَالْقَوَاعِدُ</text>
+
+      <circle cx="50" cy="522" r="3.5" fill="#0F766E" />
+      <text x="62" y="526" class="f-sans item-main">9 Kata Tanya (<tspan class="f-arab item-arab">أَدَوَاتُ الِاسْتِفْهَامِ</tspan>)</text>
+      <text x="62" y="546" class="f-arab item-arab" style="font-size:15px;">مَنْ، مَا، مَاذَا، لِمَاذَا، أَيْنَ، هَلْ، كَيْفَ، مَتَى، كَمْ</text>
+
+      <circle cx="50" cy="574" r="3.5" fill="#0F766E" />
+      <text x="62" y="578" class="f-sans item-main">Khabar Muqaddam + Mubtada' Muakhkhar</text>
+      <text x="62" y="598" class="f-sans item-sub">Contoh: <tspan class="f-arab item-arab">فِي غُرْفَةِ نَوْمِي سَرِيْرٌ</tspan></text>
+
+      <circle cx="50" cy="626" r="3.5" fill="#0F766E" />
+      <text x="62" y="630" class="f-sans item-main">Pola Huruf Jar &amp; Keterangan Tempat</text>
+      <text x="62" y="650" class="f-sans item-sub">Contoh: <tspan class="f-arab item-arab">عَلَى الْمَكْتَبِ مِصْبَاحُ الدِّرَاسَةِ</tspan></text>
+    </g>
+
+    
+    <g filter="url(#softShadow)">
+      <rect x="620" y="454" width="350" height="210" rx="14" fill="#FFFBEB" stroke="#0F5132" stroke-width="1.8" />
+      <path d="M 620 468 Q 620 454 634 454 L 956 454 Q 970 454 970 468 L 970 496 L 620 496 Z" fill="#0F5132" />
+      <text x="795" y="480" text-anchor="middle" class="f-sans card-title">4. PANCA CINTA &amp; ASESMEN</text>
+
+      <circle cx="640" cy="522" r="3.5" fill="#0F5132" />
+      <text x="652" y="526" class="f-sans item-main">Integrasi Nilai Panca Cinta</text>
+      <text x="652" y="545" class="f-sans item-sub">Cinta Allah, Ilmu, Diri, Sesama &amp; Lingkungan</text>
+
+      <circle cx="640" cy="574" r="3.5" fill="#0F5132" />
+      <text x="652" y="578" class="f-sans item-main">Pembiasaan «<tspan class="f-arab item-arab">بَيْتِي جَنَّتِي</tspan>»</text>
+      <text x="652" y="597" class="f-sans item-sub">Kebersihan rumah, hormat orang tua &amp; adab tamu</text>
+
+      <circle cx="640" cy="626" r="3.5" fill="#0F5132" />
+      <text x="652" y="630" class="f-sans item-main">Evaluasi Terpadu Ramah Siswa</text>
+      <text x="652" y="649" class="f-sans item-sub">Formatif, Gim Interaktif, Sumatif &amp; Refleksi</text>
+    </g>
+
+    
+    <g filter="url(#softShadow)">
+      <rect x="387" y="307" width="226" height="130" rx="22" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="6,4" />
+      <rect x="395" y="315" width="210" height="114" rx="16" fill="#0F5132" stroke="#FFFFFF" stroke-width="3" />
+      <text x="500" y="362" text-anchor="middle" class="f-arab hub-arab">اَلْبَيْتُ</text>
+      <text x="500" y="391" text-anchor="middle" class="f-sans hub-id">RUMAH (AL-BAYT)</text>
+      <text x="500" y="412" text-anchor="middle" class="f-sans hub-sub">Tema Utama Bab I • Fase D</text>
+    </g>
+
+    
+    <text x="500" y="688" text-anchor="middle" class="f-sans footer-txt">Media Pembelajaran Statis Google Sites • Bahasa Arab Kelas VII • Standar Kontras WCAG 2.2 AA</text>
+  </g>
+
+  
+  <rect x="1" y="1" width="998" height="702" rx="18" ry="18" fill="none" stroke="#CBD5E1" stroke-width="2" />
+</svg>
