@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Evaluasi Bab, Refleksi & Proyek — Bahasa Arab VII Al-Bayt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif; background: #F8FAFC; color: #1E293B; line-height: 1.65; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 18px 16px 40px; }
+.hero { background: linear-gradient(135deg, #0F5132 0%, #0F766E 100%); color: #FFFFFF; border-radius: 16px; padding: 24px 22px; margin-bottom: 20px; }
+.hero h1 { font-size: clamp(22px, 4vw, 30px); line-height: 1.3; margin-bottom: 6px; }
+.hero .ar-hero { font-family: 'Scheherazade New', serif; font-size: clamp(32px, 5vw, 44px); font-weight: 700; line-height: 1.8; direction: rtl; }
+.hero p { font-size: 15px; opacity: 0.95; }
+.card { background: #FFFFFF; border: 1.5px solid #E2E8F0; border-radius: 14px; padding: 20px; margin-bottom: 18px; box-shadow: 0 2px 6px rgba(15,23,42,0.04); }
+.card-green { background: #F0FDF4; border-color: #86EFAC; }
+.card-warm { background: #FFFBEB; border-color: #FCD34D; border-left: 6px solid #92400E; }
+h2 { font-size: 20px; color: #0F5132; margin-bottom: 12px; border-bottom: 2px solid #D1FAE5; padding-bottom: 6px; }
+h3 { font-size: 16.5px; color: #0F172A; margin-bottom: 8px; }
+p { font-size: 15px; margin-bottom: 10px; }
+.ar { font-family: 'Scheherazade New', serif; font-size: 26px; font-weight: 700; line-height: 2.15; color: #0F172A; direction: rtl; unicode-bidi: isolate; }
+.ar-para { font-family: 'Scheherazade New', serif; font-size: 26px; line-height: 2.25; color: #0F172A; direction: rtl; text-align: right; max-width: 68ch; margin-left: auto; margin-bottom: 12px; }
+.inline-ar { font-family: 'Scheherazade New', serif; font-size: 22px; font-weight: 700; color: #0F172A; padding: 0 3px; }
+.hl { color: #991B1B; font-weight: 700; background: #FFFBEB; padding: 0 5px; border-radius: 5px; }
+.grid-2 { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.grid-3 { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.grid-4 { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.badge { display: inline-block; background: #0F5132; color: #FFFFFF; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; margin-bottom: 8px; }
+.badge-warm { background: #92400E; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 18px; border-radius: 10px; font-weight: 700; font-size: 14.5px; text-decoration: none; border: 1.5px solid #0F5132; background: #0F5132; color: #FFFFFF; cursor: pointer; font-family: inherit; }
+.btn:hover { background: #0B3D26; }
+.btn-outline { background: #FFFFFF; color: #0F5132; }
+.btn-outline:hover { background: #F0FDF4; }
+.btn-teal { background: #0F766E; border-color: #0F766E; color: #FFFFFF; }
+.tbl-wrap { overflow-x: auto; border-radius: 10px; border: 1px solid #CBD5E1; margin-top: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 480px; }
+th { background: #0F5132; color: #FFFFFF; text-align: left; padding: 10px 12px; }
+td { padding: 10px 12px; border-top: 1px solid #E2E8F0; vertical-align: top; }
+tr:nth-child(even) td { background: #F8FAFC; }
+details { background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+summary { cursor: pointer; font-weight: 700; color: #0F5132; min-height: 44px; display: flex; align-items: center; }
+audio { width: 100%; height: 46px; min-height: 44px; }
+.speeds { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+.spd-btn { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid #0F766E; background: #FFFFFF; color: #0F766E; font-weight: 700; font-size: 14px; cursor: pointer; font-family: inherit; }
+.spd-btn.active { background: #0F766E; color: #FFFFFF; }
+.foot-hint { text-align: center; font-size: 13.5px; color: #475569; padding: 14px; background: #F1F5F9; border-radius: 10px; margin-top: 22px; }
+.form-frame { width: 100%; height: 760px; border: 1.5px solid #CBD5E1; border-radius: 12px; background: #FFFFFF; }
+.q-item { background: #F8FAFC; border: 1.5px solid #CBD5E1; border-radius: 10px; padding: 14px; margin-bottom: 12px; }
+.q-opts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.q-opt { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid #94A3B8; background: #FFFFFF; cursor: pointer; font-family: inherit; font-size: 15px; font-weight: 600; color: #1E293B; }
+.q-opt.ok { background: #DCFCE7; border-color: #15803D; color: #14532D; }
+.q-opt.no { background: #FEE2E2; border-color: #B91C1C; color: #7F1D1D; }
+.fb { margin-top: 8px; font-size: 14px; font-weight: 600; }
+
+
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<section class="hero">
+  <h1>Evaluasi Akhir Bab I, Refleksi Diri, & Proyek Denah Rumah</h1>
+  <p>Tuntaskan Refleksi Diri dan Asesmen Sumatif tanpa login akun Google (cukup isi Nama, Kelas, dan Nomor Absen).</p>
+</section>
+
+<section class="card">
+  <h2>1. Refleksi Diri Peserta Didik (5 Pernyataan Utuh)</h2>
+  <p>Jawab dengan jujur sesuai pengalaman belajarmu pada Bab I (skala Ya / Sebagian / Belum).</p>
+  <p><a class="btn btn-outline" href="https://docs.google.com/forms/d/e/1FAIpQLSd2zWufboz38TY8KqpRq2-rkahLjYse9-JSjIyvNqkUbZX8Aw/viewform" target="_blank" rel="noopener">Buka Form Refleksi Diri di Layar Penuh ↗</a></p>
+  <iframe class="form-frame" style="height:640px;" src="https://docs.google.com/forms/d/e/1FAIpQLSd2zWufboz38TY8KqpRq2-rkahLjYse9-JSjIyvNqkUbZX8Aw/viewform?embedded=true" title="Google Forms Refleksi Diri" loading="lazy">Memuat formulir...</iframe>
+</section>
+
+<section class="card card-green">
+  <h2>2. Asesmen Sumatif Bab I: اَلْبَيْتُ</h2>
+  <p>Mencakup <strong>Bagian A (10 Pilihan Ganda)</strong>, <strong>Bagian B (10 Isian Singkat)</strong>, dan <strong>Bagian C (5 Uraian HOTS)</strong>. Disarankan membuka formulir di layar penuh agar lebih nyaman dikerjakan di ponsel.</p>
+  <p style="margin:14px 0;"><a class="btn" style="font-size:16px;padding:12px 24px;" href="https://docs.google.com/forms/d/e/1FAIpQLSdj-i4zFZi37krJaYj8jAzsPl_QcGzj3K9HWl6ZkfnlsVatkg/viewform" target="_blank" rel="noopener">Mulai Asesmen Sumatif Bab I (Layar Penuh) ↗</a></p>
+  <details>
+    <summary>Atau kerjakan langsung di dalam halaman ini</summary>
+    <iframe class="form-frame" style="margin-top:12px;" src="https://docs.google.com/forms/d/e/1FAIpQLSdj-i4zFZi37krJaYj8jAzsPl_QcGzj3K9HWl6ZkfnlsVatkg/viewform?embedded=true" title="Google Forms Asesmen Sumatif" loading="lazy">Memuat formulir...</iframe>
+  </details>
+</section>
+
+<section class="card">
+  <h2>3. Diferensiasi Pembelajaran (Remedial & Pengayaan)</h2>
+  <div class="grid-2">
+    <div class="card card-warm" style="margin:0;">
+      <span class="badge badge-warm">Jalur Remedial (< KKTP)</span>
+      <h3>Penguatan Dasar 5 Soal</h3>
+      <ol style="padding-left:18px;font-size:14.5px;line-height:1.8;">
+        <li>Sebutkan bahasa Arab dari: kamar tidur, dapur, dan ruang tamu.</li>
+        <li>Lengkapi: <bdi class="inline-ar" lang="ar" dir="rtl">فِي غُرْفَةِ النَّوْمِ ......</bdi> (tempat tidur).</li>
+        <li>Kata tanya apa yang dipakai untuk menanyakan tempat?</li>
+        <li>Apa arti kalimat <bdi class="inline-ar" lang="ar" dir="rtl">عَلَى الْمَكْتَبِ مِصْبَاحٌ</bdi>?</li>
+        <li>Ulangi menyimak audio pada menu <strong>1. Al-Mufradat</strong> lalu uji ulang di <strong>Latihan Interaktif</strong>.</li>
+      </ol>
+    </div>
+    <div class="card card-green" style="margin:0;">
+      <span class="badge">Jalur Pengayaan (Nilai ≥ 85)</span>
+      <h3>Tantangan Baca Tanpa Harakat (Pre-A1 → A1)</h3>
+      <p>Coba baca 3 kalimat berikut tanpa harakat, lalu terjemahkan ke bahasa Indonesia:</p>
+      <div class="ar" style="text-align:right;font-size:24px;" lang="ar" dir="rtl">1. في غرفة الجلوس صوفة وتلفاز.</div>
+      <div class="ar" style="text-align:right;font-size:24px;" lang="ar" dir="rtl">2. أين تصلي المغرب مع أسرتك؟</div>
+      <div class="ar" style="text-align:right;font-size:24px;" lang="ar" dir="rtl">3. أحافظ على نظافة بيتي لأن بيتي جنتي.</div>
+      <p style="margin-top:8px;font-size:14px;"><strong>Pilihan Proyek Lanjutan:</strong> Buat poster infografis Panca Cinta di rumah, video tur kamar 1 menit berbahasa Arab, atau kamus saku 32 kata bergambar.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>4. Proyek Denah Rumah & Jadwal Kebersihan Keluarga</h2>
+  <p>Buatlah denah rumah impianmu berlabel bahasa Arab lengkap dengan jadwal piket kebersihan keluarga, dinilai dengan rumus <strong>Nilai Akhir = Total Skor × 10</strong> (maksimal 100):</p>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Kriteria Penilaian Proyek</th><th>Bobot Maksimal</th></tr></thead>
+      <tbody>
+        <tr><td>Kelengkapan minimal 8 label ruangan/benda Arab berharakat benar</td><td>3 poin</td></tr>
+        <tr><td>Keterpaduan jadwal kebersihan mencerminkan nilai Cinta Lingkungan</td><td>3 poin</td></tr>
+        <tr><td>Kerapian tata letak, keterbacaan tulisan Arab, dan kreativitas visual</td><td>2 poin</td></tr>
+        <tr><td>Ketepatan presentasi lisan / pengumpulan tepat waktu</td><td>2 poin</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card card-green" style="border:2px solid #0F5132;">
+  <span class="badge">Cahaya Hikmah — Spiritualitas Rumah</span>
+  <h2>5. Rumah sebagai Nikmat dan Tempat Berkah</h2>
+  <div class="ar-para" lang="ar" dir="rtl">وَاللَّهُ جَعَلَ لَكُمْ مِنْ بُيُوتِكُمْ سَكَنًا</div>
+  <p><em>"Dan Allah menjadikan bagimu rumah-rumahmu sebagai tempat tinggal (yang memberi ketenangan)."</em> (QS. An-Nahl: 80)</p>
+  <p style="margin-top:10px;">Rasulullah saw. juga berpesan bahwa kebersihan adalah bagian dari iman dan rumah yang dipenuhi dzikir serta kasih sayang akan diliputi keberkahan (HR. At-Tirmidzi). Biasakan 4 pilar akhlak di rumah: <strong>(1) Mengucap salam saat masuk</strong>, <strong>(2) Menjaga kebersihan</strong>, <strong>(3) Menghormati orang tua</strong>, dan <strong>(4) Memuliakan tamu</strong>.</p>
+  <div class="grid-2" style="margin-top:12px;">
+    <div class="card" style="margin:0;"><div style="font-weight:700;color:#0F5132;">Doa Keluar Rumah:</div><div class="ar" style="text-align:right;font-size:23px;" lang="ar" dir="rtl">بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ</div></div>
+    <div class="card" style="margin:0;"><div style="font-weight:700;color:#0F5132;">Doa Masuk Rumah:</div><div class="ar" style="text-align:right;font-size:23px;" lang="ar" dir="rtl">بِسْمِ اللَّهِ وَلَجْنَا، وَبِسْمِ اللَّهِ خَرَجْنَا، وَعَلَى رَبِّنَا تَوَكَّلْنَا</div></div>
+  </div>
+</section>
+<div class="foot-hint">Lihat glosarium lengkap dan pemberitahuan privasi anak pada menu <strong>Informasi & Privasi</strong>.</div>
+
+</main>
+<script>
+document.addEventListener("play", function(e) {
+  document.querySelectorAll("audio").forEach(function(a) { if (a !== e.target) a.pause(); });
+}, true);
+function setRate(audioId, rate, btn) {
+  var el = document.getElementById(audioId);
+  if (el) el.playbackRate = rate;
+  btn.parentElement.querySelectorAll(".spd-btn").forEach(function(b) { b.classList.remove("active"); });
+  btn.classList.add("active");
+}
+
+</script>
+</body>
+</html>

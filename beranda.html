@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beranda — Bahasa Arab VII Al-Bayt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif; background: #F8FAFC; color: #1E293B; line-height: 1.65; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 18px 16px 40px; }
+.hero { background: linear-gradient(135deg, #0F5132 0%, #0F766E 100%); color: #FFFFFF; border-radius: 16px; padding: 24px 22px; margin-bottom: 20px; }
+.hero h1 { font-size: clamp(22px, 4vw, 30px); line-height: 1.3; margin-bottom: 6px; }
+.hero .ar-hero { font-family: 'Scheherazade New', serif; font-size: clamp(32px, 5vw, 44px); font-weight: 700; line-height: 1.8; direction: rtl; }
+.hero p { font-size: 15px; opacity: 0.95; }
+.card { background: #FFFFFF; border: 1.5px solid #E2E8F0; border-radius: 14px; padding: 20px; margin-bottom: 18px; box-shadow: 0 2px 6px rgba(15,23,42,0.04); }
+.card-green { background: #F0FDF4; border-color: #86EFAC; }
+.card-warm { background: #FFFBEB; border-color: #FCD34D; border-left: 6px solid #92400E; }
+h2 { font-size: 20px; color: #0F5132; margin-bottom: 12px; border-bottom: 2px solid #D1FAE5; padding-bottom: 6px; }
+h3 { font-size: 16.5px; color: #0F172A; margin-bottom: 8px; }
+p { font-size: 15px; margin-bottom: 10px; }
+.ar { font-family: 'Scheherazade New', serif; font-size: 26px; font-weight: 700; line-height: 2.15; color: #0F172A; direction: rtl; unicode-bidi: isolate; }
+.ar-para { font-family: 'Scheherazade New', serif; font-size: 26px; line-height: 2.25; color: #0F172A; direction: rtl; text-align: right; max-width: 68ch; margin-left: auto; margin-bottom: 12px; }
+.inline-ar { font-family: 'Scheherazade New', serif; font-size: 22px; font-weight: 700; color: #0F172A; padding: 0 3px; }
+.hl { color: #991B1B; font-weight: 700; background: #FFFBEB; padding: 0 5px; border-radius: 5px; }
+.grid-2 { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.grid-3 { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.grid-4 { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.badge { display: inline-block; background: #0F5132; color: #FFFFFF; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; margin-bottom: 8px; }
+.badge-warm { background: #92400E; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 18px; border-radius: 10px; font-weight: 700; font-size: 14.5px; text-decoration: none; border: 1.5px solid #0F5132; background: #0F5132; color: #FFFFFF; cursor: pointer; font-family: inherit; }
+.btn:hover { background: #0B3D26; }
+.btn-outline { background: #FFFFFF; color: #0F5132; }
+.btn-outline:hover { background: #F0FDF4; }
+.btn-teal { background: #0F766E; border-color: #0F766E; color: #FFFFFF; }
+.tbl-wrap { overflow-x: auto; border-radius: 10px; border: 1px solid #CBD5E1; margin-top: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 480px; }
+th { background: #0F5132; color: #FFFFFF; text-align: left; padding: 10px 12px; }
+td { padding: 10px 12px; border-top: 1px solid #E2E8F0; vertical-align: top; }
+tr:nth-child(even) td { background: #F8FAFC; }
+details { background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+summary { cursor: pointer; font-weight: 700; color: #0F5132; min-height: 44px; display: flex; align-items: center; }
+audio { width: 100%; height: 46px; min-height: 44px; }
+.speeds { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+.spd-btn { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid #0F766E; background: #FFFFFF; color: #0F766E; font-weight: 700; font-size: 14px; cursor: pointer; font-family: inherit; }
+.spd-btn.active { background: #0F766E; color: #FFFFFF; }
+.foot-hint { text-align: center; font-size: 13.5px; color: #475569; padding: 14px; background: #F1F5F9; border-radius: 10px; margin-top: 22px; }
+.form-frame { width: 100%; height: 760px; border: 1.5px solid #CBD5E1; border-radius: 12px; background: #FFFFFF; }
+.q-item { background: #F8FAFC; border: 1.5px solid #CBD5E1; border-radius: 10px; padding: 14px; margin-bottom: 12px; }
+.q-opts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.q-opt { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid #94A3B8; background: #FFFFFF; cursor: pointer; font-family: inherit; font-size: 15px; font-weight: 600; color: #1E293B; }
+.q-opt.ok { background: #DCFCE7; border-color: #15803D; color: #14532D; }
+.q-opt.no { background: #FEE2E2; border-color: #B91C1C; color: #7F1D1D; }
+.fb { margin-top: 8px; font-size: 14px; font-weight: 600; }
+
+
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<section class="hero" style="text-align:center;">
+  <div class="ar-hero" lang="ar" dir="rtl">اَلْبَيْتُ — بَيْتِي جَنَّتِي</div>
+  <h1>Website Media Pembelajaran Bahasa Arab Kelas VII — Al-Bayt (Rumah)</h1>
+  <p>Modul Digital Interaktif Fase D MTs/SMP • Kurikulum Berbasis Cinta (Panca Cinta) • TA 2026/2027</p>
+</section>
+
+<section class="card card-warm">
+  <div class="grid-2" style="align-items:center;">
+    <div>
+      <span class="badge badge-warm">Apersepsi Bab I</span>
+      <h2>Pagi yang Hangat di Rumah Salma</h2>
+      <p>Pagi ini, Salma membantu ibu menyiapkan sarapan di ruang makan, lalu merapikan kamar tidurnya sebelum berangkat ke madrasah. Rumah yang bersih dan tertata membuat seluruh anggota keluarga merasa nyaman saat belajar, beristirahat, dan beribadah bersama.</p>
+      <p>Di bab ini, kamu akan mempelajari 32 kosakata rumah, menyimak dialog aktivitas Ali, mempraktikkan adab bertamu, membaca teks <em>Baiti Jannati</em>, menguasai 9 kata tanya, hingga menulis paragraf deskripsi rumahmu sendiri.</p>
+      <div class="grid-3" style="margin-top:12px;">
+        <div class="card" style="margin:0;padding:10px;text-align:center;border-color:#0F766E;">
+          <bdi class="ar" style="font-size:24px;" lang="ar" dir="rtl">مَاذَا عَمِلْتَ؟</bdi>
+          <div style="font-size:13px;font-weight:700;color:#0F5132;">Apa yang telah kamu kerjakan?</div>
+        </div>
+        <div class="card" style="margin:0;padding:10px;text-align:center;border-color:#0F766E;">
+          <bdi class="ar" style="font-size:24px;" lang="ar" dir="rtl">لِمَاذَا قَرَأْتَ الْمَجَلَّةَ؟</bdi>
+          <div style="font-size:13px;font-weight:700;color:#0F5132;">Mengapa kamu membaca majalah?</div>
+        </div>
+        <div class="card" style="margin:0;padding:10px;text-align:center;border-color:#0F766E;">
+          <bdi class="ar" style="font-size:24px;" lang="ar" dir="rtl">أَكَلْتُ الْخُبْزَ</bdi>
+          <div style="font-size:13px;font-weight:700;color:#0F5132;">Saya telah memakan roti</div>
+        </div>
+      </div>
+    </div>
+    <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_01_albayt.webp" alt="Ilustrasi Rumah Bersih dan Asri" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;border:1px solid #E2E8F0;" loading="lazy">
+  </div>
+</section>
+
+<section class="card">
+  <h2>Pertanyaan Pemantik — Yuk, Pikirkan Sebelum Belajar!</h2>
+  <details><summary>1. Ruangan apa saja yang ada di rumahmu dan apa kegiatan keluargamu di sana?</summary><p style="margin-top:8px;">Pikirkan ruang tidur, ruang tamu, ruang keluarga, dapur, ruang makan, kamar mandi, mushalla, hingga taman. Kamu akan mempelajari nama Arab seluruh ruangan itu di Modul 1.</p></details>
+  <details><summary>2. Bagaimana cara menanyakan lokasi benda atau kegiatan anggota keluarga dalam bahasa Arab?</summary><p style="margin-top:8px;">Kamu akan mengenal 9 kata tanya (<em>Adawatul Istifham</em>) seperti <bdi class="inline-ar" lang="ar" dir="rtl">أَيْنَ</bdi> (di mana) dan <bdi class="inline-ar" lang="ar" dir="rtl">مَاذَا</bdi> (apa yang) di Modul 5.</p></details>
+  <details><summary>3. Mengapa menjaga kebersihan rumah termasuk wujud syukur dan cinta lingkungan?</summary><p style="margin-top:8px;">Dalam semangat <em>Baiti Jannati</em> dan Panca Cinta, rumah yang bersih menumbuhkan ketenangan beribadah dan kesehatan keluarga.</p></details>
+  <details><summary>4. Bagaimana adab menyambut tamu yang baik menurut ajaran Islam?</summary><p style="margin-top:8px;">Menyambut dengan salam, senyum, dan mempersilakan duduk di ruang tamu akan kamu praktikkan pada Modul 2 (Lentera Aswaja) dan Modul 3 (Hiwar).</p></details>
+</section>
+
+<section class="card">
+  <h2>Peta 6 Modul Pembelajaran Bab I</h2>
+  <p>Pilih modul berurutan melalui menu <strong>Materi Pembelajaran</strong> pada bilah navigasi di bagian atas Google Sites:</p>
+  <div class="grid-2">
+    <div class="card card-green" style="margin:0;"><h3>1. Al-Mufradat (20 Menit)</h3><p>32 kartu kosakata rumah bergambar WebP + audio pelafalan Arab Fusha.</p></div>
+    <div class="card card-green" style="margin:0;"><h3>2. Al-Istima' (20 Menit)</h3><p>Audio dialog <em>Ansyithatu 'Aliyyin</em> (1,0× & 0,8×), transkrip lipat, Lentera Aswaja, dan kuis formatif.</p></div>
+    <div class="card card-green" style="margin:0;"><h3>3. Al-Kalam / Hiwar (25 Menit)</h3><p>Percakapan <em>Ziyaratun ilal-Bait</em> 12 baris RTL tentang adab bertamu + rubrik praktik berpasangan.</p></div>
+    <div class="card card-green" style="margin:0;"><h3>4. Al-Qira'ah (20 Menit)</h3><p>Teks bacaan <em>Baiti Jannati</em> 3 paragraf berharakat + audio pemandu + sorotan kaidah.</p></div>
+    <div class="card card-green" style="margin:0;"><h3>5. At-Tarakib / Qawaid (20 Menit)</h3><p>9 <em>Adawatul Istifham</em>, pola <em>Khabar Muqaddam + Mubtada' Muakhkhar</em>, dan latihan terbimbing.</p></div>
+    <div class="card card-green" style="margin:0;"><h3>6. Al-Kitabah (25 Menit)</h3><p>Paragraf model deskripsi rumah, latihan susun kalimat acak, dan kerangka menulis 5 kalimat.</p></div>
+  </div>
+</section>
+<div class="foot-hint">Website Media Pembelajaran Bahasa Arab VII — Al-Bayt (TA 2026/2027) • Gunakan menu navigasi di atas untuk berpindah ke <strong>Panduan Belajar & CP/TP</strong> atau <strong>1. Al-Mufradat</strong>.</div>
+
+</main>
+<script>
+document.addEventListener("play", function(e) {
+  document.querySelectorAll("audio").forEach(function(a) { if (a !== e.target) a.pause(); });
+}, true);
+function setRate(audioId, rate, btn) {
+  var el = document.getElementById(audioId);
+  if (el) el.playbackRate = rate;
+  btn.parentElement.querySelectorAll(".spd-btn").forEach(function(b) { b.classList.remove("active"); });
+  btn.classList.add("active");
+}
+
+</script>
+</body>
+</html>

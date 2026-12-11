@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2. Al-Istima' — Bahasa Arab VII Al-Bayt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif; background: #F8FAFC; color: #1E293B; line-height: 1.65; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 18px 16px 40px; }
+.hero { background: linear-gradient(135deg, #0F5132 0%, #0F766E 100%); color: #FFFFFF; border-radius: 16px; padding: 24px 22px; margin-bottom: 20px; }
+.hero h1 { font-size: clamp(22px, 4vw, 30px); line-height: 1.3; margin-bottom: 6px; }
+.hero .ar-hero { font-family: 'Scheherazade New', serif; font-size: clamp(32px, 5vw, 44px); font-weight: 700; line-height: 1.8; direction: rtl; }
+.hero p { font-size: 15px; opacity: 0.95; }
+.card { background: #FFFFFF; border: 1.5px solid #E2E8F0; border-radius: 14px; padding: 20px; margin-bottom: 18px; box-shadow: 0 2px 6px rgba(15,23,42,0.04); }
+.card-green { background: #F0FDF4; border-color: #86EFAC; }
+.card-warm { background: #FFFBEB; border-color: #FCD34D; border-left: 6px solid #92400E; }
+h2 { font-size: 20px; color: #0F5132; margin-bottom: 12px; border-bottom: 2px solid #D1FAE5; padding-bottom: 6px; }
+h3 { font-size: 16.5px; color: #0F172A; margin-bottom: 8px; }
+p { font-size: 15px; margin-bottom: 10px; }
+.ar { font-family: 'Scheherazade New', serif; font-size: 26px; font-weight: 700; line-height: 2.15; color: #0F172A; direction: rtl; unicode-bidi: isolate; }
+.ar-para { font-family: 'Scheherazade New', serif; font-size: 26px; line-height: 2.25; color: #0F172A; direction: rtl; text-align: right; max-width: 68ch; margin-left: auto; margin-bottom: 12px; }
+.inline-ar { font-family: 'Scheherazade New', serif; font-size: 22px; font-weight: 700; color: #0F172A; padding: 0 3px; }
+.hl { color: #991B1B; font-weight: 700; background: #FFFBEB; padding: 0 5px; border-radius: 5px; }
+.grid-2 { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.grid-3 { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.grid-4 { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.badge { display: inline-block; background: #0F5132; color: #FFFFFF; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; margin-bottom: 8px; }
+.badge-warm { background: #92400E; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 18px; border-radius: 10px; font-weight: 700; font-size: 14.5px; text-decoration: none; border: 1.5px solid #0F5132; background: #0F5132; color: #FFFFFF; cursor: pointer; font-family: inherit; }
+.btn:hover { background: #0B3D26; }
+.btn-outline { background: #FFFFFF; color: #0F5132; }
+.btn-outline:hover { background: #F0FDF4; }
+.btn-teal { background: #0F766E; border-color: #0F766E; color: #FFFFFF; }
+.tbl-wrap { overflow-x: auto; border-radius: 10px; border: 1px solid #CBD5E1; margin-top: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 480px; }
+th { background: #0F5132; color: #FFFFFF; text-align: left; padding: 10px 12px; }
+td { padding: 10px 12px; border-top: 1px solid #E2E8F0; vertical-align: top; }
+tr:nth-child(even) td { background: #F8FAFC; }
+details { background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+summary { cursor: pointer; font-weight: 700; color: #0F5132; min-height: 44px; display: flex; align-items: center; }
+audio { width: 100%; height: 46px; min-height: 44px; }
+.speeds { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+.spd-btn { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid #0F766E; background: #FFFFFF; color: #0F766E; font-weight: 700; font-size: 14px; cursor: pointer; font-family: inherit; }
+.spd-btn.active { background: #0F766E; color: #FFFFFF; }
+.foot-hint { text-align: center; font-size: 13.5px; color: #475569; padding: 14px; background: #F1F5F9; border-radius: 10px; margin-top: 22px; }
+.form-frame { width: 100%; height: 760px; border: 1.5px solid #CBD5E1; border-radius: 12px; background: #FFFFFF; }
+.q-item { background: #F8FAFC; border: 1.5px solid #CBD5E1; border-radius: 10px; padding: 14px; margin-bottom: 12px; }
+.q-opts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.q-opt { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid #94A3B8; background: #FFFFFF; cursor: pointer; font-family: inherit; font-size: 15px; font-weight: 600; color: #1E293B; }
+.q-opt.ok { background: #DCFCE7; border-color: #15803D; color: #14532D; }
+.q-opt.no { background: #FEE2E2; border-color: #B91C1C; color: #7F1D1D; }
+.fb { margin-top: 8px; font-size: 14px; font-weight: 600; }
+
+
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<section class="hero">
+  <div class="ar-hero" lang="ar" dir="rtl">اَلِاسْتِمَاعُ — أَنْشِطَةُ عَلِيٍّ فِي الْبَيْتِ</div>
+  <h1>Modul 2: Al-Istima' (Menyimak Dialog)</h1>
+  <p>Dengarkan percakapan antara Hasan dan Ali minimal 2 kali sebelum membuka transkrip lipat.</p>
+</section>
+
+<section class="card card-green">
+  <h2>1. Audio Utama Al-Istima' (Kecepatan Normal & Lambat)</h2>
+  <audio id="istAudio" controls preload="metadata">
+    <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_ist_01_ansyithatu_aliyyin.mp3" type="audio/mpeg">
+  </audio>
+  <div class="speeds">
+    <span style="font-size:13.5px;font-weight:700;color:#334155;">Kecepatan Putar:</span>
+    <button class="spd-btn active" onclick="setRate('istAudio', 1.0, this)">Normal (1,0×)</button>
+    <button class="spd-btn" onclick="setRate('istAudio', 0.8, this)">Lambat (0,8×)</button>
+  </div>
+</section>
+
+<section class="card">
+  <h2>2. Transkrip Lipat (Aksesibilitas & UDL 3.0)</h2>
+  <details>
+    <summary>Buka / Tutup Transkrip Dialog Ansyithatu 'Aliyyin (17 Baris RTL)</summary>
+    <div style="margin-top:10px;"><div style="padding:10px 12px;border-bottom:1px solid #E2E8F0;"><div style="font-size:12.5px;font-weight:700;color:#0F766E;">Judul</div><div class="ar" style="text-align:right;" lang="ar" dir="rtl">أَنْشِطَةُ عَلِيٍّ فِي الْبَيْتِ.</div><div style="font-size:14px;color:#475569;">Aktivitas Ali di Rumah.</div></div><div style="padding:10px 12px;border-bottom:1px solid #E2E8F0;"><div style="font-size:12.5px;font-weight:700;color:#0F766E;">Hasan</div><div class="ar" style="text-align:right;" lang="ar" dir="rtl">السَّلَامُ عَلَيْكُمْ يَا عَلِيُّ، كَيْفَ حَالُكَ الْيَوْمَ؟</div><div style="font-size:14px;color:#475569;">Assalamu'alaikum wahai Ali, bagaimana kabarmu hari ini?</div></div><div style="padding:10px 12px;border-bottom:1px solid #E2E8F0;"><div style="font-size:12.5px;font-weight:700;color:#0F766E;">Ali</div><div class="ar" style="text-align:right;" lang="ar" dir="rtl">وَعَلَيْكُمُ السَّلَامُ يَا حَسَنُ، أَنَا بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ.</div><div style="font-size:14px;color:#475569;">Wa'alaikumussalam wahai Hasan, aku baik-baik saja, alhamdulillah.</div></div><div style="padding:10px 12px;border-bottom:1px solid #E2E8F0;"><div style="font-size:12.5px;font-weight:700;color:#0F766E;">Hasan</div><div class="ar" style="text-align:right;" lang="ar" dir="rtl">مَاذَا عَمِلْتَ فِي بَيْتِكَ بَعْدَ الرُّجُوعِ مِنَ الْمَدْرَسَةِ؟</div><div style="font-size:14px;color:#475569;">Apa yang telah kamu kerjakan di rumahmu sepulang dari madrasah?</div></div><div style="padding:10px 12px;border-bottom:1px solid #E2E8F0;"><div style="font-size:12.5px;font-weight:700;color:#0F766E;">Ali</div><div class="ar" style="text-align:right;" lang="ar" dir="rtl">عَمِلْتُ وَاجِبِيَ الْمَنْزِلِيَّ فِي غُرْفَةِ النَّوْمِ عَلَى الْمَكْتَبِ.</div><div style="font-size:14px;color:#475569;">Aku mengerjakan PR-ku di kamar tidur di atas meja belajar.</div></div><div style="padding:10px 12px;border-bottom:1px solid #E2E8F0;"><div style="font-size:12.5px;font-weight:700;color:#0F766E;">Hasan</div><div class="ar" style="text-align:right;" lang="ar" dir="rtl">وَمَاذَا فَعَلْتَ بَعْدَ الدِّرَاسَةِ؟</div><div style="font-size:14px;color:#475569;">Lalu apa yang kamu lakukan setelah belajar?</div></div><div style="padding:10px 12px;border-bottom:1px solid #E2E8F0;"><div style="font-size:12.5px;font-weight:700;color:#0F766E;">Ali</div><div class="ar" style="text-align:right;" lang="ar" dir="rtl">ذَهَبْتُ إِلَى غُرْفَةِ الطَّعَامِ، وَأَكَلْتُ الْخُبْزَ وَشَرِبْتُ الْمَاءَ مِنَ الْكُوبِ.</div><div style="font-size:14px;color:#475569;">Aku pergi ke ruang makan, lalu makan roti dan minum air dari gelas.</div></div><div style="padding:10px 12px;border-bottom:1px solid #E2E8F0;"><div style="font-size:12.5px;font-weight:700;color:#0F766E;">Hasan</div><div class="ar" style="text-align:right;" lang="ar" dir="rtl">أَيْنَ قَرَأْتَ الْمَجَلَّةَ فِي الْمَسَاءِ؟</div><div style="font-size:14px;color:#475569;">Di mana kamu membaca majalah pada sore hari?</div></div><div style="padding:10px 12px;border-bottom:1px solid #E2E8F0;"><div style="font-size:12.5px;font-weight:700;color:#0F766E;">Ali</div><div class="ar" style="text-align:right;" lang="ar" dir="rtl">قَرَأْتُ الْمَجَلَّةَ فِي غُرْفَةِ الْجُلُوسِ عَلَى الصُّوفَةِ، مَعَ أُسْرَتِي.</div><div style="font-size:14px;color:#475569;">Aku membaca majalah di ruang keluarga di atas sofa, bersama keluargaku.</div></div><div style="padding:10px 12px;border-bottom:1px solid #E2E8F0;"><div style="font-size:12.5px;font-weight:700;color:#0F766E;">Hasan</div><div class="ar" style="text-align:right;" lang="ar" dir="rtl">لِمَاذَا قَرَأْتَ الْمَجَلَّةَ؟</div><div style="font-size:14px;color:#475569;">Mengapa kamu membaca majalah?</div></div><div style="padding:10px 12px;border-bottom:1px solid #E2E8F0;"><div style="font-size:12.5px;font-weight:700;color:#0F766E;">Ali</div><div class="ar" style="text-align:right;" lang="ar" dir="rtl">لِأَنَّ الْمَجَلَّةَ مُفِيدَةٌ وَفِيهَا مَعْلُومَاتٌ جَدِيدَةٌ.</div><div style="font-size:14px;color:#475569;">Karena majalah itu bermanfaat dan berisi informasi baru.</div></div><div style="padding:10px 12px;border-bottom:1px solid #E2E8F0;"><div style="font-size:12.5px;font-weight:700;color:#0F766E;">Hasan</div><div class="ar" style="text-align:right;" lang="ar" dir="rtl">وَأَيْنَ تُصَلِّي الْمَغْرِبَ مَعَ أُسْرَتِكَ؟</div><div style="font-size:14px;color:#475569;">Dan di mana kamu shalat Maghrib bersama keluargamu?</div></div><div style="padding:10px 12px;border-bottom:1px solid #E2E8F0;"><div style="font-size:12.5px;font-weight:700;color:#0F766E;">Ali</div><div class="ar" style="text-align:right;" lang="ar" dir="rtl">أُصَلِّي الْمَغْرِبَ جَمَاعَةً مَعَ أُسْرَتِي فِي الْمُصَلَّى.</div><div style="font-size:14px;color:#475569;">Aku shalat Maghrib berjamaah bersama keluargaku di mushalla.</div></div><div style="padding:10px 12px;border-bottom:1px solid #E2E8F0;"><div style="font-size:12.5px;font-weight:700;color:#0F766E;">Hasan</div><div class="ar" style="text-align:right;" lang="ar" dir="rtl">وَإِذَا جَاءَ الضُّيُوفُ إِلَى بَيْتِكَ، أَيْنَ تَسْتَقْبِلُهُمْ؟</div><div style="font-size:14px;color:#475569;">Dan jika tamu datang ke rumahmu, di mana kamu menyambut mereka?</div></div><div style="padding:10px 12px;border-bottom:1px solid #E2E8F0;"><div style="font-size:12.5px;font-weight:700;color:#0F766E;">Ali</div><div class="ar" style="text-align:right;" lang="ar" dir="rtl">أَسْتَقْبِلُ الضُّيُوفَ بِأَدَبٍ وَابْتِسَامَةٍ فِي غُرْفَةِ الضُّيُوفِ.</div><div style="font-size:14px;color:#475569;">Aku menyambut tamu dengan adab dan senyuman di ruang tamu.</div></div><div style="padding:10px 12px;border-bottom:1px solid #E2E8F0;"><div style="font-size:12.5px;font-weight:700;color:#0F766E;">Hasan</div><div class="ar" style="text-align:right;" lang="ar" dir="rtl">مَا شَاءَ اللَّهُ، أَنْشِطَتُكَ فِي الْبَيْتِ مُنَظَّمَةٌ جِدًّا!</div><div style="font-size:14px;color:#475569;">Masya Allah, aktivitasmu di rumah sangat teratur!</div></div><div style="padding:10px 12px;border-bottom:1px solid #E2E8F0;"><div style="font-size:12.5px;font-weight:700;color:#0F766E;">Ali</div><div class="ar" style="text-align:right;" lang="ar" dir="rtl">شُكْرًا يَا حَسَنُ، بَيْتِي جَنَّتِي.</div><div style="font-size:14px;color:#475569;">Terima kasih Hasan, rumahku adalah surgaku.</div></div></div>
+  </details>
+</section>
+
+<section class="card">
+  <h2>3. Aktivitas Pemahaman Mandiri (5 Pertanyaan Lisan)</h2>
+  <ol style="padding-left:20px;line-height:1.8;font-size:15px;">
+    <li>Apa yang dikerjakan Ali sepulang dari madrasah dan di mana ia mengerjakannya?</li>
+    <li>Makanan dan minuman apa yang disantap Ali di ruang makan (<bdi class="inline-ar" lang="ar" dir="rtl">غُرْفَةُ الطَّعَامِ</bdi>)?</li>
+    <li>Di mana Ali membaca majalah pada sore hari, dan mengapa ia gemar membacanya?</li>
+    <li>Di mana Ali menunaikan shalat Maghrib berjamaah bersama keluarganya?</li>
+    <li>Bagaimana sikap Ali saat menyambut tamu yang datang ke rumahnya?</li>
+  </ol>
+</section>
+
+<section class="card card-warm">
+  <span class="badge badge-warm">Lentera Aswaja & Adab Bertamu</span>
+  <h2>4. Memuliakan Tamu & Orang Tua dalam Tradisi Ahlussunnah wal Jama'ah</h2>
+  <p>Islam mengajarkan bahwa memuliakan tamu (<em>ikramudh-dhaif</em>) adalah bagian dari keimanan. Di rumah, seorang pelajar yang berakhlak karimah selalu mendahulukan salam, berwajah ramah, berbicara lembut kepada orang tua, dan mempersilakan tamu dengan penuh hormat:</p>
+  <div class="grid-3" style="margin-top:10px;">
+    <div class="card" style="margin:0;padding:12px;text-align:center;"><div class="ar" lang="ar" dir="rtl">السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ</div><div style="font-size:13.5px;color:#0F5132;font-weight:700;">Semoga keselamatan & rahmat Allah tercurah atas kalian</div></div>
+    <div class="card" style="margin:0;padding:12px;text-align:center;"><div class="ar" lang="ar" dir="rtl">أَهْلًا وَسَهْلًا فِي بَيْتِنَا</div><div style="font-size:13.5px;color:#0F5132;font-weight:700;">Selamat datang di rumah kami</div></div>
+    <div class="card" style="margin:0;padding:12px;text-align:center;"><div class="ar" lang="ar" dir="rtl">تَفَضَّلْ بِالْجُلُوسِ</div><div style="font-size:13.5px;color:#0F5132;font-weight:700;">Silakan duduk</div></div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>5. Kuis Formatif Al-Istima' (5 Soal Benar/Salah — Tanpa Login)</h2>
+  <p>Isi Nama, Kelas, dan Nomor Absen lalu jawab 5 pernyataan sesuai audio dialog di atas.</p>
+  <p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdengNWEy0EXmCn1-RW9rrDpv4zPDZIud-qNGlisv-A-igCsQ/viewform" target="_blank" rel="noopener">Buka Kuis Formatif di Layar Penuh ↗</a></p>
+  <iframe class="form-frame" src="https://docs.google.com/forms/d/e/1FAIpQLSdengNWEy0EXmCn1-RW9rrDpv4zPDZIud-qNGlisv-A-igCsQ/viewform?embedded=true" title="Google Forms Formatif Al-Istima'" loading="lazy">Memuat formulir...</iframe>
+</section>
+<div class="foot-hint">Selesai menyimak? Lanjutkan ke menu <strong>Materi Pembelajaran → 3. Al-Kalam / Hiwar</strong> di bilah atas.</div>
+
+</main>
+<script>
+document.addEventListener("play", function(e) {
+  document.querySelectorAll("audio").forEach(function(a) { if (a !== e.target) a.pause(); });
+}, true);
+function setRate(audioId, rate, btn) {
+  var el = document.getElementById(audioId);
+  if (el) el.playbackRate = rate;
+  btn.parentElement.querySelectorAll(".spd-btn").forEach(function(b) { b.classList.remove("active"); });
+  btn.classList.add("active");
+}
+
+</script>
+</body>
+</html>

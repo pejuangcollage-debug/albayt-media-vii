@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3. Al-Kalam / Hiwar — Bahasa Arab VII Al-Bayt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif; background: #F8FAFC; color: #1E293B; line-height: 1.65; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 18px 16px 40px; }
+.hero { background: linear-gradient(135deg, #0F5132 0%, #0F766E 100%); color: #FFFFFF; border-radius: 16px; padding: 24px 22px; margin-bottom: 20px; }
+.hero h1 { font-size: clamp(22px, 4vw, 30px); line-height: 1.3; margin-bottom: 6px; }
+.hero .ar-hero { font-family: 'Scheherazade New', serif; font-size: clamp(32px, 5vw, 44px); font-weight: 700; line-height: 1.8; direction: rtl; }
+.hero p { font-size: 15px; opacity: 0.95; }
+.card { background: #FFFFFF; border: 1.5px solid #E2E8F0; border-radius: 14px; padding: 20px; margin-bottom: 18px; box-shadow: 0 2px 6px rgba(15,23,42,0.04); }
+.card-green { background: #F0FDF4; border-color: #86EFAC; }
+.card-warm { background: #FFFBEB; border-color: #FCD34D; border-left: 6px solid #92400E; }
+h2 { font-size: 20px; color: #0F5132; margin-bottom: 12px; border-bottom: 2px solid #D1FAE5; padding-bottom: 6px; }
+h3 { font-size: 16.5px; color: #0F172A; margin-bottom: 8px; }
+p { font-size: 15px; margin-bottom: 10px; }
+.ar { font-family: 'Scheherazade New', serif; font-size: 26px; font-weight: 700; line-height: 2.15; color: #0F172A; direction: rtl; unicode-bidi: isolate; }
+.ar-para { font-family: 'Scheherazade New', serif; font-size: 26px; line-height: 2.25; color: #0F172A; direction: rtl; text-align: right; max-width: 68ch; margin-left: auto; margin-bottom: 12px; }
+.inline-ar { font-family: 'Scheherazade New', serif; font-size: 22px; font-weight: 700; color: #0F172A; padding: 0 3px; }
+.hl { color: #991B1B; font-weight: 700; background: #FFFBEB; padding: 0 5px; border-radius: 5px; }
+.grid-2 { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.grid-3 { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.grid-4 { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.badge { display: inline-block; background: #0F5132; color: #FFFFFF; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; margin-bottom: 8px; }
+.badge-warm { background: #92400E; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 18px; border-radius: 10px; font-weight: 700; font-size: 14.5px; text-decoration: none; border: 1.5px solid #0F5132; background: #0F5132; color: #FFFFFF; cursor: pointer; font-family: inherit; }
+.btn:hover { background: #0B3D26; }
+.btn-outline { background: #FFFFFF; color: #0F5132; }
+.btn-outline:hover { background: #F0FDF4; }
+.btn-teal { background: #0F766E; border-color: #0F766E; color: #FFFFFF; }
+.tbl-wrap { overflow-x: auto; border-radius: 10px; border: 1px solid #CBD5E1; margin-top: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 480px; }
+th { background: #0F5132; color: #FFFFFF; text-align: left; padding: 10px 12px; }
+td { padding: 10px 12px; border-top: 1px solid #E2E8F0; vertical-align: top; }
+tr:nth-child(even) td { background: #F8FAFC; }
+details { background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+summary { cursor: pointer; font-weight: 700; color: #0F5132; min-height: 44px; display: flex; align-items: center; }
+audio { width: 100%; height: 46px; min-height: 44px; }
+.speeds { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+.spd-btn { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid #0F766E; background: #FFFFFF; color: #0F766E; font-weight: 700; font-size: 14px; cursor: pointer; font-family: inherit; }
+.spd-btn.active { background: #0F766E; color: #FFFFFF; }
+.foot-hint { text-align: center; font-size: 13.5px; color: #475569; padding: 14px; background: #F1F5F9; border-radius: 10px; margin-top: 22px; }
+.form-frame { width: 100%; height: 760px; border: 1.5px solid #CBD5E1; border-radius: 12px; background: #FFFFFF; }
+.q-item { background: #F8FAFC; border: 1.5px solid #CBD5E1; border-radius: 10px; padding: 14px; margin-bottom: 12px; }
+.q-opts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.q-opt { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid #94A3B8; background: #FFFFFF; cursor: pointer; font-family: inherit; font-size: 15px; font-weight: 600; color: #1E293B; }
+.q-opt.ok { background: #DCFCE7; border-color: #15803D; color: #14532D; }
+.q-opt.no { background: #FEE2E2; border-color: #B91C1C; color: #7F1D1D; }
+.fb { margin-top: 8px; font-size: 14px; font-weight: 600; }
+
+
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<section class="hero">
+  <div class="ar-hero" lang="ar" dir="rtl">اَلْكَلَامُ / اَلْحِوَارُ — زِيَارَةٌ إِلَى الْبَيْتِ</div>
+  <h1>Modul 3: Al-Kalam / Hiwar (Percakapan Berpasangan)</h1>
+  <p>Pelajari dialog kunjungan ke rumah antara Ahmad dan Yusuf, lalu praktikkan secara berpasangan di kelas.</p>
+</section>
+
+<section class="card card-warm">
+  <h2>1. Video Model Percakapan (Slot YouTube Unlisted)</h2>
+  <div style="width:100%;aspect-ratio:16/9;max-height:360px;background:#0F172A;color:#F8FAFC;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;">
+    <div style="font-size:34px;margin-bottom:8px;">🎬</div>
+    <h3 style="color:#FFFFFF;">Video Hiwar: Ziyaratun ilal-Bait (Ahmad & Yusuf)</h3>
+    <p style="max-width:520px;opacity:0.85;">Slot video YouTube <em>Unlisted + Made for Kids</em> (VID_HWR_01) siap ditautkan segera setelah proses rekaman selesai. Sementara ini, praktikkan langsung dengan naskah RTL berharakat lengkap di bawah.</p>
+  </div>
+</section>
+
+<section class="card">
+  <h2>2. Naskah Percakapan 12 Baris (Gelembung Dialog RTL)</h2>
+  
+    <div style="max-width:86%;margin-left:auto;background:#F0FDF4;border:1.5px solid #16A34A;border-radius:14px;padding:12px 16px;margin-bottom:10px;">
+      <div style="font-size:12.5px;font-weight:700;color:#16A34A;">Ahmad</div>
+      <div class="ar" style="text-align:right;font-size:25px;" lang="ar" dir="rtl">السَّلَامُ عَلَيْكُمْ يَا يُوسُفُ!</div>
+      <div style="font-size:14px;color:#334155;">Assalamu'alaikum wahai Yusuf!</div>
+    </div>
+    <div style="max-width:86%;margin-right:auto;background:#EFF6FF;border:1.5px solid #2563EB;border-radius:14px;padding:12px 16px;margin-bottom:10px;">
+      <div style="font-size:12.5px;font-weight:700;color:#2563EB;">Yusuf</div>
+      <div class="ar" style="text-align:right;font-size:25px;" lang="ar" dir="rtl">وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ! أَهْلًا وَسَهْلًا يَا أَحْمَدُ، تَفَضَّلْ بِالدُّخُولِ.</div>
+      <div style="font-size:14px;color:#334155;">Wa'alaikumussalam warahmatullah! Selamat datang Ahmad, silakan masuk.</div>
+    </div>
+    <div style="max-width:86%;margin-left:auto;background:#F0FDF4;border:1.5px solid #16A34A;border-radius:14px;padding:12px 16px;margin-bottom:10px;">
+      <div style="font-size:12.5px;font-weight:700;color:#16A34A;">Ahmad</div>
+      <div class="ar" style="text-align:right;font-size:25px;" lang="ar" dir="rtl">شُكْرًا جَزِيلًا. مَا شَاءَ اللَّهُ، بَيْتُكَ نَظِيفٌ وَجَمِيلٌ جِدًّا!</div>
+      <div style="font-size:14px;color:#334155;">Terima kasih banyak. Masya Allah, rumahmu sangat bersih dan indah!</div>
+    </div>
+    <div style="max-width:86%;margin-right:auto;background:#EFF6FF;border:1.5px solid #2563EB;border-radius:14px;padding:12px 16px;margin-bottom:10px;">
+      <div style="font-size:12.5px;font-weight:700;color:#2563EB;">Yusuf</div>
+      <div class="ar" style="text-align:right;font-size:25px;" lang="ar" dir="rtl">تَفَضَّلْ بِالْجُلُوسِ فِي غُرْفَةِ الضُّيُوفِ. هَذِهِ الصُّوفَةُ مُرِيحَةٌ.</div>
+      <div style="font-size:14px;color:#334155;">Silakan duduk di ruang tamu. Sofa ini nyaman.</div>
+    </div>
+    <div style="max-width:86%;margin-left:auto;background:#F0FDF4;border:1.5px solid #16A34A;border-radius:14px;padding:12px 16px;margin-bottom:10px;">
+      <div style="font-size:12.5px;font-weight:700;color:#16A34A;">Ahmad</div>
+      <div class="ar" style="text-align:right;font-size:25px;" lang="ar" dir="rtl">كَمْ غُرْفَةً فِي بَيْتِكَ يَا يُوسُفُ؟</div>
+      <div style="font-size:14px;color:#334155;">Berapa ruangan yang ada di rumahmu wahai Yusuf?</div>
+    </div>
+    <div style="max-width:86%;margin-right:auto;background:#EFF6FF;border:1.5px solid #2563EB;border-radius:14px;padding:12px 16px;margin-bottom:10px;">
+      <div style="font-size:12.5px;font-weight:700;color:#2563EB;">Yusuf</div>
+      <div class="ar" style="text-align:right;font-size:25px;" lang="ar" dir="rtl">فِي بَيْتِي سَبْعُ غُرَفٍ: غُرْفَةُ الضُّيُوفِ، وَغُرْفَةُ الْجُلُوسِ، وَغُرْفَتَا النَّوْمِ، وَغُرْفَةُ الطَّعَامِ، وَالْمَطْبَخُ، وَالْمُصَلَّى.</div>
+      <div style="font-size:14px;color:#334155;">Di rumahku ada 7 ruangan: ruang tamu, ruang keluarga, dua kamar tidur, ruang makan, dapur, dan mushalla.</div>
+    </div>
+    <div style="max-width:86%;margin-left:auto;background:#F0FDF4;border:1.5px solid #16A34A;border-radius:14px;padding:12px 16px;margin-bottom:10px;">
+      <div style="font-size:12.5px;font-weight:700;color:#16A34A;">Ahmad</div>
+      <div class="ar" style="text-align:right;font-size:25px;" lang="ar" dir="rtl">أَيْنَ تَدْرُسُ وَتَعْمَلُ الْوَاجِبَ الْمَنْزِلِيَّ؟</div>
+      <div style="font-size:14px;color:#334155;">Di mana kamu belajar dan mengerjakan PR?</div>
+    </div>
+    <div style="max-width:86%;margin-right:auto;background:#EFF6FF;border:1.5px solid #2563EB;border-radius:14px;padding:12px 16px;margin-bottom:10px;">
+      <div style="font-size:12.5px;font-weight:700;color:#2563EB;">Yusuf</div>
+      <div class="ar" style="text-align:right;font-size:25px;" lang="ar" dir="rtl">أَدْرُسُ فِي غُرْفَةِ النَّوْمِ عَلَى الْمَكْتَبِ، وَعَلَى الْمَكْتَبِ مِصْبَاحٌ وَكُتُبٌ.</div>
+      <div style="font-size:14px;color:#334155;">Aku belajar di kamar tidur di atas meja belajar; di atas meja ada lampu dan buku-buku.</div>
+    </div>
+    <div style="max-width:86%;margin-left:auto;background:#F0FDF4;border:1.5px solid #16A34A;border-radius:14px;padding:12px 16px;margin-bottom:10px;">
+      <div style="font-size:12.5px;font-weight:700;color:#16A34A;">Ahmad</div>
+      <div class="ar" style="text-align:right;font-size:25px;" lang="ar" dir="rtl">وَأَيْنَ تَجْتَمِعُ مَعَ أُسْرَتِكَ فِي الْمَسَاءِ؟</div>
+      <div style="font-size:14px;color:#334155;">Dan di mana kamu berkumpul bersama keluargamu di sore hari?</div>
+    </div>
+    <div style="max-width:86%;margin-right:auto;background:#EFF6FF;border:1.5px solid #2563EB;border-radius:14px;padding:12px 16px;margin-bottom:10px;">
+      <div style="font-size:12.5px;font-weight:700;color:#2563EB;">Yusuf</div>
+      <div class="ar" style="text-align:right;font-size:25px;" lang="ar" dir="rtl">نَجْتَمِعُ فِي غُرْفَةِ الْجُلُوسِ، وَنُصَلِّي جَمَاعَةً فِي الْمُصَلَّى.</div>
+      <div style="font-size:14px;color:#334155;">Kami berkumpul di ruang keluarga, dan shalat berjamaah di mushalla.</div>
+    </div>
+    <div style="max-width:86%;margin-left:auto;background:#F0FDF4;border:1.5px solid #16A34A;border-radius:14px;padding:12px 16px;margin-bottom:10px;">
+      <div style="font-size:12.5px;font-weight:700;color:#16A34A;">Ahmad</div>
+      <div class="ar" style="text-align:right;font-size:25px;" lang="ar" dir="rtl">هَلْ أَمَامَ بَيْتِكَ حَدِيقَةٌ؟</div>
+      <div style="font-size:14px;color:#334155;">Apakah di depan rumahmu ada taman?</div>
+    </div>
+    <div style="max-width:86%;margin-right:auto;background:#EFF6FF;border:1.5px solid #2563EB;border-radius:14px;padding:12px 16px;margin-bottom:10px;">
+      <div style="font-size:12.5px;font-weight:700;color:#2563EB;">Yusuf</div>
+      <div class="ar" style="text-align:right;font-size:25px;" lang="ar" dir="rtl">نَعَمْ، أَمَامَ الْبَيْتِ حَدِيقَةٌ صَغِيرَةٌ فِيهَا أَزْهَارٌ جَمِيلَةٌ.</div>
+      <div style="font-size:14px;color:#334155;">Ya, di depan rumah ada taman kecil berisi bunga-bunga yang indah.</div>
+    </div>
+</section>
+
+<section class="card">
+  <h2>3. Tugas Praktik Berpasangan (Role-Play) & Rubrik Penilaian</h2>
+  <p>Bersama teman sebangkumu, susun dan peragakan dialog minimal <strong>8 baris</strong> tentang rumahmu sendiri menggunakan minimal 5 kosakata <em>Al-Bayt</em> dan 3 kata tanya.</p>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Aspek Penilaian</th><th>Skor 4 (Sangat Baik)</th><th>Skor 3 (Baik)</th><th>Skor 2 (Cukup)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Kelancaran & Intonasi</strong></td><td>Lancar, jeda alami, tanpa ragu.</td><td>Cukup lancar, 1–2 jeda singkat.</td><td>Masih sering terhenti membaca teks.</td></tr>
+        <tr><td><strong>Makhraj & Harakat</strong></td><td>Pelafalan huruf dan panjang-pendek tepat.</td><td>1–3 kekeliruan harakat ringan.</td><td>Beberapa huruf/harakat kurang tepat.</td></tr>
+        <tr><td><strong>Kosakata & Kaidah</strong></td><td>Memuat ≥5 mufradat & ≥3 kata tanya tepat.</td><td>Memuat 4 mufradat & 2 kata tanya.</td><td>Kosakata terbatas (<4 kata).</td></tr>
+        <tr><td><strong>Adab & Ekspresi</strong></td><td>Salam, senyum, dan gestur sopan sangat baik.</td><td>Cukup sopan dan percaya diri.</td><td>Kurang kontak mata / ekspresi kaku.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<div class="foot-hint">Siap lanjut membaca teks? Buka menu <strong>Materi Pembelajaran → 4. Al-Qira'ah</strong> di bilah atas.</div>
+
+</main>
+<script>
+document.addEventListener("play", function(e) {
+  document.querySelectorAll("audio").forEach(function(a) { if (a !== e.target) a.pause(); });
+}, true);
+function setRate(audioId, rate, btn) {
+  var el = document.getElementById(audioId);
+  if (el) el.playbackRate = rate;
+  btn.parentElement.querySelectorAll(".spd-btn").forEach(function(b) { b.classList.remove("active"); });
+  btn.classList.add("active");
+}
+
+</script>
+</body>
+</html>

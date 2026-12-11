@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1. Al-Mufradat — Bahasa Arab VII Al-Bayt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif; background: #F8FAFC; color: #1E293B; line-height: 1.65; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 18px 16px 40px; }
+.hero { background: linear-gradient(135deg, #0F5132 0%, #0F766E 100%); color: #FFFFFF; border-radius: 16px; padding: 24px 22px; margin-bottom: 20px; }
+.hero h1 { font-size: clamp(22px, 4vw, 30px); line-height: 1.3; margin-bottom: 6px; }
+.hero .ar-hero { font-family: 'Scheherazade New', serif; font-size: clamp(32px, 5vw, 44px); font-weight: 700; line-height: 1.8; direction: rtl; }
+.hero p { font-size: 15px; opacity: 0.95; }
+.card { background: #FFFFFF; border: 1.5px solid #E2E8F0; border-radius: 14px; padding: 20px; margin-bottom: 18px; box-shadow: 0 2px 6px rgba(15,23,42,0.04); }
+.card-green { background: #F0FDF4; border-color: #86EFAC; }
+.card-warm { background: #FFFBEB; border-color: #FCD34D; border-left: 6px solid #92400E; }
+h2 { font-size: 20px; color: #0F5132; margin-bottom: 12px; border-bottom: 2px solid #D1FAE5; padding-bottom: 6px; }
+h3 { font-size: 16.5px; color: #0F172A; margin-bottom: 8px; }
+p { font-size: 15px; margin-bottom: 10px; }
+.ar { font-family: 'Scheherazade New', serif; font-size: 26px; font-weight: 700; line-height: 2.15; color: #0F172A; direction: rtl; unicode-bidi: isolate; }
+.ar-para { font-family: 'Scheherazade New', serif; font-size: 26px; line-height: 2.25; color: #0F172A; direction: rtl; text-align: right; max-width: 68ch; margin-left: auto; margin-bottom: 12px; }
+.inline-ar { font-family: 'Scheherazade New', serif; font-size: 22px; font-weight: 700; color: #0F172A; padding: 0 3px; }
+.hl { color: #991B1B; font-weight: 700; background: #FFFBEB; padding: 0 5px; border-radius: 5px; }
+.grid-2 { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.grid-3 { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.grid-4 { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.badge { display: inline-block; background: #0F5132; color: #FFFFFF; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; margin-bottom: 8px; }
+.badge-warm { background: #92400E; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 18px; border-radius: 10px; font-weight: 700; font-size: 14.5px; text-decoration: none; border: 1.5px solid #0F5132; background: #0F5132; color: #FFFFFF; cursor: pointer; font-family: inherit; }
+.btn:hover { background: #0B3D26; }
+.btn-outline { background: #FFFFFF; color: #0F5132; }
+.btn-outline:hover { background: #F0FDF4; }
+.btn-teal { background: #0F766E; border-color: #0F766E; color: #FFFFFF; }
+.tbl-wrap { overflow-x: auto; border-radius: 10px; border: 1px solid #CBD5E1; margin-top: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 480px; }
+th { background: #0F5132; color: #FFFFFF; text-align: left; padding: 10px 12px; }
+td { padding: 10px 12px; border-top: 1px solid #E2E8F0; vertical-align: top; }
+tr:nth-child(even) td { background: #F8FAFC; }
+details { background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+summary { cursor: pointer; font-weight: 700; color: #0F5132; min-height: 44px; display: flex; align-items: center; }
+audio { width: 100%; height: 46px; min-height: 44px; }
+.speeds { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+.spd-btn { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid #0F766E; background: #FFFFFF; color: #0F766E; font-weight: 700; font-size: 14px; cursor: pointer; font-family: inherit; }
+.spd-btn.active { background: #0F766E; color: #FFFFFF; }
+.foot-hint { text-align: center; font-size: 13.5px; color: #475569; padding: 14px; background: #F1F5F9; border-radius: 10px; margin-top: 22px; }
+.form-frame { width: 100%; height: 760px; border: 1.5px solid #CBD5E1; border-radius: 12px; background: #FFFFFF; }
+.q-item { background: #F8FAFC; border: 1.5px solid #CBD5E1; border-radius: 10px; padding: 14px; margin-bottom: 12px; }
+.q-opts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.q-opt { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid #94A3B8; background: #FFFFFF; cursor: pointer; font-family: inherit; font-size: 15px; font-weight: 600; color: #1E293B; }
+.q-opt.ok { background: #DCFCE7; border-color: #15803D; color: #14532D; }
+.q-opt.no { background: #FEE2E2; border-color: #B91C1C; color: #7F1D1D; }
+.fb { margin-top: 8px; font-size: 14px; font-weight: 600; }
+
+
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<section class="hero">
+  <div class="ar-hero" lang="ar" dir="rtl">اَلْمُفْرَدَاتُ</div>
+  <h1>Modul 1: Al-Mufradat (32 Kosakata Rumah)</h1>
+  <p>Tekan tombol putar (▶) pada setiap kartu untuk menyimak pelafalan Arab Fusha, lalu tirukan dengan lantang sebanyak 3 kali.</p>
+</section>
+
+<section class="card">
+  <h2>Klaster A — Rumah dan Ruangan (<bdi class="inline-ar" lang="ar" dir="rtl">اَلْبَيْتُ وَالْغُرَفُ</bdi>) • 10 Kosakata</h2>
+  <div class="grid-3">
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_01_albayt.webp" alt="Ilustrasi Rumah" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلْبَيْتُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Rumah</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Rumah">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_01_albayt.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_02_alghurfah.webp" alt="Ilustrasi Kamar / ruangan" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلْغُرْفَةُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Kamar / ruangan</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Kamar / ruangan">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_02_alghurfah.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_03_ghurfatun_naum.webp" alt="Ilustrasi Kamar tidur" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">غُرْفَةُ النَّوْمِ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Kamar tidur</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Kamar tidur">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_03_ghurfatun_naum.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_04_ghurfatul_julus.webp" alt="Ilustrasi Ruang keluarga" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">غُرْفَةُ الْجُلُوسِ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Ruang keluarga</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Ruang keluarga">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_04_ghurfatul_julus.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_05_ghurfatudh_dhuyuf.webp" alt="Ilustrasi Ruang tamu" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">غُرْفَةُ الضُّيُوفِ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Ruang tamu</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Ruang tamu">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_05_ghurfatudh_dhuyuf.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_06_ghurfatuth_thaam.webp" alt="Ilustrasi Ruang makan" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">غُرْفَةُ الطَّعَامِ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Ruang makan</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Ruang makan">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_06_ghurfatuth_thaam.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_07_almathbakh.webp" alt="Ilustrasi Dapur" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلْمَطْبَخُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Dapur</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Dapur">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_07_almathbakh.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_08_alhammam.webp" alt="Ilustrasi Kamar mandi" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلْحَمَّامُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Kamar mandi</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Kamar mandi">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_08_alhammam.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_09_almushalla.webp" alt="Ilustrasi Mushalla / tempat shalat" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلْمُصَلَّى</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Mushalla / tempat shalat</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Mushalla / tempat shalat">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_09_almushalla.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_10_alhadiqah.webp" alt="Ilustrasi Taman" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلْحَدِيقَةُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Taman</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Taman">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_10_alhadiqah.mp3" type="audio/mpeg">
+          </audio>
+        </article></div>
+</section>
+
+<section class="card">
+  <h2>Klaster B — Bagian-Bagian Rumah (<bdi class="inline-ar" lang="ar" dir="rtl">أَجْزَاءُ الْبَيْتِ</bdi>) • 6 Kosakata</h2>
+  <div class="grid-3">
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_11_albab.webp" alt="Ilustrasi Pintu" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلْبَابُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Pintu</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Pintu">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_11_albab.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_12_annafidzah.webp" alt="Ilustrasi Jendela" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلنَّافِذَةُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Jendela</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Jendela">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_12_annafidzah.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_13_assaqf.webp" alt="Ilustrasi Atap / langit-langit" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلسَّقْفُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Atap / langit-langit</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Atap / langit-langit">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_13_assaqf.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_14_aljidar.webp" alt="Ilustrasi Dinding" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلْجِدَارُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Dinding</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Dinding">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_14_aljidar.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_15_alardh.webp" alt="Ilustrasi Lantai / tanah" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلْأَرْضُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Lantai / tanah</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Lantai / tanah">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_15_alardh.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_16_assullam.webp" alt="Ilustrasi Tangga" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلسُّلَّمُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Tangga</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Tangga">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_16_assullam.mp3" type="audio/mpeg">
+          </audio>
+        </article></div>
+</section>
+
+<section class="card">
+  <h2>Klaster C — Benda-Benda di Rumah (<bdi class="inline-ar" lang="ar" dir="rtl">أَشْيَاءُ الْبَيْتِ</bdi>) • 16 Kosakata</h2>
+  <div class="grid-3">
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_17_assarir.webp" alt="Ilustrasi Tempat tidur" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلسَّرِيرُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Tempat tidur</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Tempat tidur">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_17_assarir.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_18_alwisadah.webp" alt="Ilustrasi Bantal" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلْوِسَادَةُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Bantal</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Bantal">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_18_alwisadah.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_19_alkhizanah.webp" alt="Ilustrasi Lemari" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلْخِزَانَةُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Lemari</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Lemari">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_19_alkhizanah.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_20_almaktab.webp" alt="Ilustrasi Meja belajar / kerja" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلْمَكْتَبُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Meja belajar / kerja</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Meja belajar / kerja">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_20_almaktab.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_21_alkursiyy.webp" alt="Ilustrasi Kursi" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلْكُرْسِيُّ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Kursi</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Kursi">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_21_alkursiyy.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_22_almishbah.webp" alt="Ilustrasi Lampu" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلْمِصْبَاحُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Lampu</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Lampu">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_22_almishbah.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_23_attilfaz.webp" alt="Ilustrasi Televisi" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلتِّلْفَازُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Televisi</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Televisi">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_23_attilfaz.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_24_ashshufah.webp" alt="Ilustrasi Sofa" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلصُّوفَةُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Sofa</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Sofa">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_24_ashshufah.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_25_assajjadah.webp" alt="Ilustrasi Karpet / sajadah" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلسَّجَّادَةُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Karpet / sajadah</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Karpet / sajadah">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_25_assajjadah.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_26_ashshurah.webp" alt="Ilustrasi Foto / gambar" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلصُّورَةُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Foto / gambar</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Foto / gambar">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_26_ashshurah.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_27_assaah.webp" alt="Ilustrasi Jam dinding" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلسَّاعَةُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Jam dinding</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Jam dinding">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_27_assaah.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_28_azzahriyyah.webp" alt="Ilustrasi Pot / vas bunga" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلزَّهْرِيَّةُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Pot / vas bunga</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Pot / vas bunga">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_28_azzahriyyah.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_29_ashshahn.webp" alt="Ilustrasi Piring" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلصَّحْنُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Piring</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Piring">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_29_ashshahn.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_30_alkub.webp" alt="Ilustrasi Gelas" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلْكُوبُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Gelas</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Gelas">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_30_alkub.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_31_almilaaqah.webp" alt="Ilustrasi Sendok" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلْمِلْعَقَةُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Sendok</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Sendok">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_31_almilaaqah.mp3" type="audio/mpeg">
+          </audio>
+        </article>
+
+        <article class="card card-green" style="margin:0;padding:12px;text-align:center;display:flex;flex-direction:column;justify-content:space-between;gap:8px;">
+          <img src="https://pejuangcollage-debug.github.io/albayt-media-vii/img_mfr_32_asysyaukah.webp" alt="Ilustrasi Garpu" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#FFFFFF;" loading="lazy">
+          <div class="ar" style="font-size:28px;line-height:2.0;" lang="ar" dir="rtl">اَلشَّوْكَةُ</div>
+          <div style="font-size:15px;font-weight:700;color:#0F5132;">Garpu</div>
+          <audio controls preload="metadata" aria-label="Pelafalan Garpu">
+            <source src="https://pejuangcollage-debug.github.io/albayt-media-vii/aud_mfr_32_asysyaukah.mp3" type="audio/mpeg">
+          </audio>
+        </article></div>
+</section>
+<div class="foot-hint">Sudah hafal 32 kosakata? Uji kemampuanmu di <strong>Evaluasi & Proyek → Latihan Interaktif</strong> atau lanjut ke <strong>2. Al-Istima'</strong>.</div>
+
+</main>
+<script>
+document.addEventListener("play", function(e) {
+  document.querySelectorAll("audio").forEach(function(a) { if (a !== e.target) a.pause(); });
+}, true);
+function setRate(audioId, rate, btn) {
+  var el = document.getElementById(audioId);
+  if (el) el.playbackRate = rate;
+  btn.parentElement.querySelectorAll(".spd-btn").forEach(function(b) { b.classList.remove("active"); });
+  btn.classList.add("active");
+}
+
+</script>
+</body>
+</html>

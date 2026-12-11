@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Informasi & Privasi — Bahasa Arab VII Al-Bayt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif; background: #F8FAFC; color: #1E293B; line-height: 1.65; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 18px 16px 40px; }
+.hero { background: linear-gradient(135deg, #0F5132 0%, #0F766E 100%); color: #FFFFFF; border-radius: 16px; padding: 24px 22px; margin-bottom: 20px; }
+.hero h1 { font-size: clamp(22px, 4vw, 30px); line-height: 1.3; margin-bottom: 6px; }
+.hero .ar-hero { font-family: 'Scheherazade New', serif; font-size: clamp(32px, 5vw, 44px); font-weight: 700; line-height: 1.8; direction: rtl; }
+.hero p { font-size: 15px; opacity: 0.95; }
+.card { background: #FFFFFF; border: 1.5px solid #E2E8F0; border-radius: 14px; padding: 20px; margin-bottom: 18px; box-shadow: 0 2px 6px rgba(15,23,42,0.04); }
+.card-green { background: #F0FDF4; border-color: #86EFAC; }
+.card-warm { background: #FFFBEB; border-color: #FCD34D; border-left: 6px solid #92400E; }
+h2 { font-size: 20px; color: #0F5132; margin-bottom: 12px; border-bottom: 2px solid #D1FAE5; padding-bottom: 6px; }
+h3 { font-size: 16.5px; color: #0F172A; margin-bottom: 8px; }
+p { font-size: 15px; margin-bottom: 10px; }
+.ar { font-family: 'Scheherazade New', serif; font-size: 26px; font-weight: 700; line-height: 2.15; color: #0F172A; direction: rtl; unicode-bidi: isolate; }
+.ar-para { font-family: 'Scheherazade New', serif; font-size: 26px; line-height: 2.25; color: #0F172A; direction: rtl; text-align: right; max-width: 68ch; margin-left: auto; margin-bottom: 12px; }
+.inline-ar { font-family: 'Scheherazade New', serif; font-size: 22px; font-weight: 700; color: #0F172A; padding: 0 3px; }
+.hl { color: #991B1B; font-weight: 700; background: #FFFBEB; padding: 0 5px; border-radius: 5px; }
+.grid-2 { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.grid-3 { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.grid-4 { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.badge { display: inline-block; background: #0F5132; color: #FFFFFF; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; margin-bottom: 8px; }
+.badge-warm { background: #92400E; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 18px; border-radius: 10px; font-weight: 700; font-size: 14.5px; text-decoration: none; border: 1.5px solid #0F5132; background: #0F5132; color: #FFFFFF; cursor: pointer; font-family: inherit; }
+.btn:hover { background: #0B3D26; }
+.btn-outline { background: #FFFFFF; color: #0F5132; }
+.btn-outline:hover { background: #F0FDF4; }
+.btn-teal { background: #0F766E; border-color: #0F766E; color: #FFFFFF; }
+.tbl-wrap { overflow-x: auto; border-radius: 10px; border: 1px solid #CBD5E1; margin-top: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 480px; }
+th { background: #0F5132; color: #FFFFFF; text-align: left; padding: 10px 12px; }
+td { padding: 10px 12px; border-top: 1px solid #E2E8F0; vertical-align: top; }
+tr:nth-child(even) td { background: #F8FAFC; }
+details { background: #FFFFFF; border: 1.5px solid #CBD5E1; border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+summary { cursor: pointer; font-weight: 700; color: #0F5132; min-height: 44px; display: flex; align-items: center; }
+audio { width: 100%; height: 46px; min-height: 44px; }
+.speeds { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+.spd-btn { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid #0F766E; background: #FFFFFF; color: #0F766E; font-weight: 700; font-size: 14px; cursor: pointer; font-family: inherit; }
+.spd-btn.active { background: #0F766E; color: #FFFFFF; }
+.foot-hint { text-align: center; font-size: 13.5px; color: #475569; padding: 14px; background: #F1F5F9; border-radius: 10px; margin-top: 22px; }
+.form-frame { width: 100%; height: 760px; border: 1.5px solid #CBD5E1; border-radius: 12px; background: #FFFFFF; }
+.q-item { background: #F8FAFC; border: 1.5px solid #CBD5E1; border-radius: 10px; padding: 14px; margin-bottom: 12px; }
+.q-opts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.q-opt { min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1.5px solid #94A3B8; background: #FFFFFF; cursor: pointer; font-family: inherit; font-size: 15px; font-weight: 600; color: #1E293B; }
+.q-opt.ok { background: #DCFCE7; border-color: #15803D; color: #14532D; }
+.q-opt.no { background: #FEE2E2; border-color: #B91C1C; color: #7F1D1D; }
+.fb { margin-top: 8px; font-size: 14px; font-weight: 600; }
+
+
+</style>
+</head>
+<body>
+<main class="wrap">
+
+<section class="hero">
+  <h1>Glosarium 32 Kosakata, Referensi, Atribusi, & Privasi Anak</h1>
+  <p>Pusat informasi, transparansi sumber ajar, dan kepatuhan pelindungan data pribadi peserta didik.</p>
+</section>
+
+<section class="card">
+  <h2>1. Glosarium 32 Kosakata Bab I (Pencarian Cepat)</h2>
+  <input type="search" oninput="filterGlos(this.value)" placeholder="Ketik kata Indonesia atau Arab untuk mencari (contoh: dapur, lampu)..." style="width:100%;min-height:44px;padding:10px 14px;border:1.5px solid #0F766E;border-radius:10px;font-size:15px;margin-bottom:10px;">
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th style="text-align:right;">Kosakata Arab (Verbatim)</th><th>Arti Indonesia</th><th>Kategori</th></tr></thead>
+      <tbody><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلْبَيْتُ</td><td><strong>Rumah</strong></td><td>Ruangan</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلْغُرْفَةُ</td><td><strong>Kamar / ruangan</strong></td><td>Ruangan</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">غُرْفَةُ النَّوْمِ</td><td><strong>Kamar tidur</strong></td><td>Ruangan</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">غُرْفَةُ الْجُلُوسِ</td><td><strong>Ruang keluarga</strong></td><td>Ruangan</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">غُرْفَةُ الضُّيُوفِ</td><td><strong>Ruang tamu</strong></td><td>Ruangan</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">غُرْفَةُ الطَّعَامِ</td><td><strong>Ruang makan</strong></td><td>Ruangan</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلْمَطْبَخُ</td><td><strong>Dapur</strong></td><td>Ruangan</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلْحَمَّامُ</td><td><strong>Kamar mandi</strong></td><td>Ruangan</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلْمُصَلَّى</td><td><strong>Mushalla / tempat shalat</strong></td><td>Ruangan</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلْحَدِيقَةُ</td><td><strong>Taman</strong></td><td>Ruangan</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلْبَابُ</td><td><strong>Pintu</strong></td><td>Bagian Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلنَّافِذَةُ</td><td><strong>Jendela</strong></td><td>Bagian Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلسَّقْفُ</td><td><strong>Atap / langit-langit</strong></td><td>Bagian Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلْجِدَارُ</td><td><strong>Dinding</strong></td><td>Bagian Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلْأَرْضُ</td><td><strong>Lantai / tanah</strong></td><td>Bagian Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلسُّلَّمُ</td><td><strong>Tangga</strong></td><td>Bagian Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلسَّرِيرُ</td><td><strong>Tempat tidur</strong></td><td>Benda di Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلْوِسَادَةُ</td><td><strong>Bantal</strong></td><td>Benda di Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلْخِزَانَةُ</td><td><strong>Lemari</strong></td><td>Benda di Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلْمَكْتَبُ</td><td><strong>Meja belajar / kerja</strong></td><td>Benda di Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلْكُرْسِيُّ</td><td><strong>Kursi</strong></td><td>Benda di Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلْمِصْبَاحُ</td><td><strong>Lampu</strong></td><td>Benda di Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلتِّلْفَازُ</td><td><strong>Televisi</strong></td><td>Benda di Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلصُّوفَةُ</td><td><strong>Sofa</strong></td><td>Benda di Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلسَّجَّادَةُ</td><td><strong>Karpet / sajadah</strong></td><td>Benda di Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلصُّورَةُ</td><td><strong>Foto / gambar</strong></td><td>Benda di Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلسَّاعَةُ</td><td><strong>Jam dinding</strong></td><td>Benda di Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلزَّهْرِيَّةُ</td><td><strong>Pot / vas bunga</strong></td><td>Benda di Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلصَّحْنُ</td><td><strong>Piring</strong></td><td>Benda di Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلْكُوبُ</td><td><strong>Gelas</strong></td><td>Benda di Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلْمِلْعَقَةُ</td><td><strong>Sendok</strong></td><td>Benda di Rumah</td></tr><tr class="gl-row"><td class="ar" style="font-size:24px;text-align:right;" lang="ar" dir="rtl">اَلشَّوْكَةُ</td><td><strong>Garpu</strong></td><td>Benda di Rumah</td></tr></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card card-green">
+  <h2>2. Pemberitahuan Privasi Anak (7 Unsur UU PDP 27/2022, PP TUNAS 17/2025, & PP 33/2026)</h2>
+  <ol style="padding-left:20px;line-height:1.85;font-size:14.5px;">
+    <li><strong>Pengelola Layanan:</strong> Website ini dikelola oleh guru/tim pengembang media pembelajaran Bahasa Arab Kelas VII semata-mata untuk kegiatan belajar mengajar.</li>
+    <li><strong>Data Minimal yang Dikumpulkan:</strong> Membaca materi dan bermain gim <strong>tidak mengumpulkan data apa pun</strong> dan tidak memerlukan login. Pada Google Forms evaluasi, data dibatasi hanya pada <strong>Nama, Kelas, dan Nomor Absen</strong>—tanpa mengumpulkan alamat email maupun foto wajah siswa.</li>
+    <li><strong>Tujuan Penggunaan:</strong> Data kuis hanya dipakai untuk penilaian pembelajaran oleh guru dan tidak pernah dibagikan ke pihak ketiga.</li>
+    <li><strong>Bebas Iklan & Pelacakan Komersial:</strong> Situs ini bebas iklan, menonaktifkan <em>View results summary</em> antar siswa, dan menolak indeks mesin pencari publik.</li>
+    <li><strong>Penyimpanan & Retensi Terbatas:</strong> Rekap nilai di Google Sheets dikunci <em>Restricted</em> (khusus guru) dan hanya disimpan selama 1 tahun ajaran (TA 2026/2027).</li>
+    <li><strong>Hak Peserta Didik & Orang Tua:</strong> Orang tua/wali berhak meninjau, mengoreksi, atau meminta penghapusan data hasil kuis anak kapan saja.</li>
+    <li><strong>Kontak Pengelola Data:</strong> Hubungi guru mata pelajaran Bahasa Arab Kelas VII atau admin madrasah/sekolah jika ada pertanyaan terkait privasi.</li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>3. Daftar Pustaka & Atribusi Aset (Format TASL)</h2>
+  <ul style="padding-left:20px;line-height:1.8;font-size:14.5px;margin-bottom:14px;">
+    <li>Kementerian Agama RI. (2025). <em>SK Dirjen Pendis No. 9941/2025 (CP Bahasa Arab Madrasah), KMA No. 1503/2025, dan SK Dirjen Pendis No. 6077/2025 (Panca Cinta KBC)</em>.</li>
+    <li>Kementerian Pendidikan Dasar dan Menengah RI. (2025). <em>Permendikdasmen No. 13 Tahun 2025</em>.</li>
+    <li>Pemerintah RI. <em>UU No. 27/2022 (PDP), PP No. 17/2025 (PP TUNAS), dan PP No. 33/2026</em>.</li>
+    <li>W3C (2024). <em>WCAG 2.2 Level AA & W3C i18n RTL/BiDi Authoring Techniques</em>; CAST (2024) <em>UDL 3.0</em>; ACTFL (2024).</li>
+  </ul>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Aset</th><th>Sumber / Lisensi</th><th>Keterangan</th></tr></thead>
+      <tbody>
+        <tr><td>32 Ilustrasi WebP, Logo, Favicon, Peta Konsep SVG</td><td>Produksi Internal Proyek Al-Bayt VII</td><td>Dioptimasi WebP/SVG untuk akses seluler ringan</td></tr>
+        <tr><td>34 Audio MP3 Arab Fusha</td><td>Sintesis Suara Neural Arab (Edge-TTS)</td><td>Audio Mono ringan, dihosting di GitHub Pages</td></tr>
+        <tr><td>Tipografi Scheherazade New & IBM Plex Sans Arabic</td><td>Google Fonts (SIL Open Font License 1.1)</td><td>Mendukung diakritik Arab penuh tanpa terpotong</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card">
+  <h2>4. Bantuan Teknis & Profil Tim Penyusun</h2>
+  <p><strong>Bantuan Teknis:</strong> Jika suara audio tidak terdengar di ponsel, pastikan mode senyap (<em>Silent</em>) dimatikan dan volume media dinaikkan. Jika halaman lambat, muat ulang peramban.</p>
+  <p><strong>Identitas Penyusun:</strong> Tim Penyusun Bahan Ajar Bahasa Arab Kelas VII — Bab I <em>Al-Bayt</em> TA 2026/2027 (termasuk koreksi identitas NIM penyusun menjadi <strong>233121008</strong> sesuai audit remediasi naskah).</p>
+</section>
+
+</main>
+<script>
+document.addEventListener("play", function(e) {
+  document.querySelectorAll("audio").forEach(function(a) { if (a !== e.target) a.pause(); });
+}, true);
+function setRate(audioId, rate, btn) {
+  var el = document.getElementById(audioId);
+  if (el) el.playbackRate = rate;
+  btn.parentElement.querySelectorAll(".spd-btn").forEach(function(b) { b.classList.remove("active"); });
+  btn.classList.add("active");
+}
+
+function filterGlos(val) {
+  var q = val.toLowerCase();
+  document.querySelectorAll('.gl-row').forEach(function(r){
+    r.style.display = r.textContent.toLowerCase().includes(q) ? '' : 'none';
+  });
+}
+
+</script>
+</body>
+</html>
